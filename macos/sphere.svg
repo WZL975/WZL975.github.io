@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="28" y1="16" x2="228" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2c246e"/>
+      <stop offset="0.52" stop-color="#191347"/>
+      <stop offset="1" stop-color="#0b0824"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 118) rotate(90) scale(96)">
+      <stop offset="0" stop-color="#7c9bff" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#4e46dc" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#100b35" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring1" x1="48" y1="54" x2="210" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#73f2ff"/>
+      <stop offset="0.45" stop-color="#f8e36d"/>
+      <stop offset="1" stop-color="#ff6ac1"/>
+    </linearGradient>
+    <linearGradient id="ring2" x1="204" y1="62" x2="54" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.55" stop-color="#90b8ff" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#f8e36d" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="128" y1="14" x2="128" y2="242" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.56"/>
+      <stop offset="0.28" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#bg)"/>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#glow)"/>
+  <rect x="15.5" y="15.5" width="225" height="225" rx="52.5" stroke="url(#rim)" stroke-width="3"/>
+  <circle cx="128" cy="128" r="70" stroke="url(#ring1)" stroke-width="4.5" stroke-opacity="0.9"/>
+  <ellipse cx="128" cy="128" rx="70" ry="29" stroke="url(#ring2)" stroke-width="3.5" transform="rotate(-24 128 128)"/>
+  <ellipse cx="128" cy="128" rx="70" ry="29" stroke="url(#ring1)" stroke-width="3.5" stroke-opacity="0.82" transform="rotate(34 128 128)"/>
+  <ellipse cx="128" cy="128" rx="31" ry="70" stroke="#ffffff" stroke-opacity="0.34" stroke-width="2.5"/>
+  <rect x="104" y="96" width="48" height="36" rx="8" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-opacity="0.72" stroke-width="2.5" transform="rotate(-9 128 114)"/>
+  <rect x="112" y="120" width="42" height="32" rx="7" fill="#5ce1ff" fill-opacity="0.28" stroke="#f8e36d" stroke-opacity="0.85" stroke-width="2.5" transform="rotate(10 133 136)"/>
+  <circle cx="72" cy="96" r="6.5" fill="#73f2ff"/>
+  <circle cx="186" cy="100" r="5.5" fill="#f8e36d"/>
+  <circle cx="164" cy="178" r="6" fill="#ff76c8"/>
+  <circle cx="88" cy="172" r="4.5" fill="#ffffff" fill-opacity="0.9"/>
+  <path d="M128 66L131.5 76.5L142 80L131.5 83.5L128 94L124.5 83.5L114 80L124.5 76.5Z" fill="#fff7b8"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="16" x2="234" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#272b3c"/>
+      <stop offset="0.55" stop-color="#171928"/>
+      <stop offset="1" stop-color="#0d0e19"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="48" y1="176" x2="206" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5ce8ff"/>
+      <stop offset="0.33" stop-color="#ffe76b"/>
+      <stop offset="0.68" stop-color="#ff6cb8"/>
+      <stop offset="1" stop-color="#7c7eff"/>
+    </linearGradient>
+    <linearGradient id="pen" x1="150" y1="54" x2="202" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#dce4f7"/>
+      <stop offset="1" stop-color="#98a7c7"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="128" y1="14" x2="128" y2="242" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.3" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="blur" x="30" y="64" width="196" height="142" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#bg)"/>
+  <rect x="15.5" y="15.5" width="225" height="225" rx="52.5" stroke="url(#rim)" stroke-width="3"/>
+  <path d="M56 172C76 118 112 104 134 138C152 166 178 156 198 106" stroke="url(#stroke)" stroke-width="24" stroke-linecap="round" opacity="0.45" filter="url(#blur)"/>
+  <path d="M56 172C76 118 112 104 134 138C152 166 178 156 198 106" stroke="url(#stroke)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M56 172C76 118 112 104 134 138C152 166 178 156 198 106" stroke="#ffffff" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+  <g transform="rotate(38 174 88)">
+    <rect x="163" y="42" width="22" height="72" rx="11" fill="url(#pen)"/>
+    <path d="M165 110H183L174 131Z" fill="#ffe76b"/>
+    <circle cx="174" cy="131" r="3" fill="#ffffff"/>
+  </g>
+  <path d="M84 74L87 83L96 86L87 89L84 98L81 89L72 86L81 83Z" fill="#fff39b"/>
+</svg>
